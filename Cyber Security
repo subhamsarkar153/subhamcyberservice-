@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subham Cyber Services</title>
+<style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif;}
+    body {background-color: #f5f6fa; color: #2f3640;}
+    header {background-color: #192a56; color: #fff; padding: 20px 0; text-align: center;}
+    header h1 {font-size: 2rem;}
+    nav {display:flex; justify-content:center; gap:20px; background-color:#273c75; padding:10px 0;}
+    nav a {color:#fff; text-decoration:none; font-weight:bold;}
+    nav a:hover {color:#fbc531;}
+    .hero {padding:50px 20px; text-align:center;}
+    .hero h2 {font-size:1.8rem; margin-bottom:20px;}
+    .hero p {font-size:1.1rem; color:#718093; margin-bottom:30px;}
+    .hero button {padding:10px 20px; font-size:1rem; background:#192a56; color:#fff; border:none; cursor:pointer; border-radius:5px; margin:5px;}
+    .hero button:hover {background:#273c75;}
+    .services, .courses {padding:50px 20px; background:#f1f2f6;}
+    .services h3, .courses h3 {text-align:center; font-size:1.5rem; margin-bottom:30px;}
+    .service-cards, .course-cards {display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+    .card {background:#fff; padding:20px; border-radius:10px; width:250px; box-shadow:0 4px 10px rgba(0,0,0,0.1); text-align:center;}
+    .card h4 {margin-bottom:10px; color:#192a56;}
+    .card p {font-size:0.95rem; color:#718093; margin-bottom:10px;}
+    .card button {padding:8px 15px; font-size:0.95rem; background:#192a56; color:#fff; border:none; border-radius:5px; cursor:pointer;}
+    .card button:hover {background:#273c75;}
+    .contact {padding:50px 20px; text-align:center;}
+    .contact h3 {font-size:1.5rem; margin-bottom:20px;}
+    .contact p {margin-bottom:10px;}
+    .contact a {color:#192a56; text-decoration:none; font-weight:bold;}
+    .contact a:hover {color:#273c75;}
+    footer {background:#192a56; color:#fff; text-align:center; padding:20px 0; margin-top:30px;}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Subham Cyber Services</h1>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Professional Cybersecurity & IT Services</h2>
+    <p>Website Vulnerability Scan, Ethical Hacking Reports, Online Courses & Consultancy</p>
+    <button onclick="window.location.href='#contact'">Contact Us</button>
+</section>
+
+<section id="services" class="services">
+    <h3>Our Services</h3>
+    <div class="service-cards">
+        <div class="card">
+            <h4>Website Scan</h4>
+            <p>Comprehensive vulnerability scanning & report with actionable insights.</p>
+        </div>
+        <div class="card">
+            <h4>Ethical Hacking Report</h4>
+            <p>Detailed penetration testing & security evaluation report for your business.</p>
+        </div>
+        <div class="card">
+            <h4>Consultancy</h4>
+            <p>Expert advice to secure your website & online presence from cyber threats.</p>
+        </div>
+        <div class="card">
+            <h4>Cyber Awareness Training</h4>
+            <p>Train your team or students about online safety, phishing & social engineering attacks.</p>
+        </div>
+        <div class="card">
+            <h4>Tool Setup & Guidance</h4>
+            <p>Assist clients with installing & configuring cybersecurity tools for personal or business use.</p>
+        </div>
+        <div class="card">
+            <h4>Online Course Support</h4>
+            <p>Help learners set up tools & follow course exercises smoothly.</p>
+        </div>
+    </div>
+</section>
+
+<section id="courses" class="courses">
+    <h3>Buy Online Courses</h3>
+    <div class="course-cards">
+        <div class="card">
+            <h4>Termux Ethical Hacking A to Z</h4>
+            <p>₹499</p>
+            <button onclick="window.open('upi://pay?pa=6295708143@fam&pn=Subham+Cyber+Services&am=499','_blank')">Buy Now</button>
+        </div>
+        <div class="card">
+            <h4>Website Scan + PDF Report</h4>
+            <p>₹299</p>
+            <button onclick="window.open('upi://pay?pa=6295708143@fam&pn=Subham+Cyber+Services&am=299','_blank')">Buy Now</button>
+        </div>
+        <div class="card">
+            <h4>Freelance Starter Pack</h4>
+            <p>₹399</p>
+            <button onclick="window.open('upi://pay?pa=6295708143@fam&pn=Subham+Cyber+Services&am=399','_blank')">Buy Now</button>
+        </div>
+        <div class="card">
+            <h4>Bengali Cybersecurity Basics</h4>
+            <p>₹199</p>
+            <button onclick="window.open('upi://pay?pa=6295708143@fam&pn=Subham+Cyber+Services&am=199','_blank')">Buy Now</button>
+        </div>
+        <div class="card">
+            <h4>Advanced Pentesting + Tools</h4>
+            <p>₹699</p>
+            <button onclick="window.open('upi://pay?pa=6295708143@fam&pn=Subham+Cyber+Services&am=699','_blank')">Buy Now</button>
+        </div>
+        <div class="card">
+            <h4>Complete Cybersecurity Masterclass</h4>
+            <p>₹999</p>
+            <button onclick="window.open('upi://pay?pa=6295708143@fam&pn=Subham+Cyber+Services&am=999','_blank')">Buy Now</button>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h3>Contact Us</h3>
+    <p>Email: <a href="mailto:subhamsarkar1080@gmail.com">subhamsarkar1080@gmail.com</a></p>
+    <p>Phone/WhatsApp: <a href="tel:+916295708143">+91-6295708143</a></p>
+    <p>Udyam Registration Number: UDYAM-WB-04-0061794</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Subham Cyber Services. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
